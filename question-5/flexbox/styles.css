@@ -1,0 +1,21 @@
+.container {
+    display: flex;
+    width: 100%;
+    border: 1px solid black;
+}
+
+.fixed {
+    width: 100px;
+    flex-shrink: 0;
+}
+
+.expanding {
+    flex: 1;
+    min-width: 0;
+}
+
+.box {
+    padding: 20px;
+    border: 1px solid gray;
+    box-sizing: border-box;
+}
